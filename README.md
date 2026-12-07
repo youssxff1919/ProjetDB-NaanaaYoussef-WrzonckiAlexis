@@ -28,14 +28,14 @@ Nous avons choisi ce sujet car il correspond directement à notre formation (cyb
 
 ## 2. Le MCD
 
-Le MCD a été produit avec l'outil de modélisation **Looping**. Il est fourni dans le dossier [`mcd/`](mcd/) :
+Le MCD a été produit avec l'outil de modélisation **Looping**. Il est fourni à la racine du dépôt :
 
 | Fichier | Contenu |
 |---|---|
-| `mcd/mcd_ctf.loo` | MCD au format Looping |
-| `mcd/mcd_ctf.png` | Capture d'écran du MCD |
+| `mcd_ctf.loo` | MCD au format Looping |
+| `mcd_ctf.png` | Capture d'écran du MCD |
 
-![MCD de la plateforme CTF](mcd/mcd_ctf.png)
+![MCD de la plateforme CTF](mcd_ctf.png)
 
 **Lecture du schéma :**
 - les **rectangles jaunes** sont les entités ; l'identifiant est souligné. Les attributs en gras sans soulignement (`pseudo`, `email`, `nom_pays`, `nom_equipe`) sont uniques ;
@@ -186,9 +186,8 @@ En plus des règles demandées :
 ```
 ProjetDB-NaanaaYoussef-WrzonckiAlexis/
 ├── README.md          ← ce rapport
-└── mcd/
-    ├── mcd_ctf.loo    ← MCD Looping
-    └── mcd_ctf.png    ← capture du MCD
+├── mcd_ctf.loo        ← MCD Looping
+└── mcd_ctf.png        ← capture du MCD
 ```
 
 **Répartition :**
