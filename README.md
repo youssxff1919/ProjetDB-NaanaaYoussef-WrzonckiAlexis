@@ -1,8 +1,8 @@
 # Projet Bases de données – Plateforme CTF
 
-**Module :** XTI107 – Bases de données 1 : Concepts de base
-**Binôme :** Youssef NAANAA – Alexis WRZONCKI
-**Sujet choisi :** Sujet n°1 – CTF (Capture The Flag)
+- **Module :** XTI107 – Bases de données 1 : Concepts de base
+- **Binôme :** Youssef NAANAA – Alexis WRZONCKI
+- **Sujet choisi :** Sujet n°1 – CTF (Capture The Flag)
 
 ---
 
@@ -193,7 +193,7 @@ ProjetDB-NaanaaYoussef-WrzonckiAlexis/
 **Répartition :**
 - **Youssef NAANAA** : modélisation du MCD dans Looping, export de la capture, sections 2 à 4.
 - **Alexis WRZONCKI** : justifications des choix de modélisation, 3FN et règles non représentables (sections 5 à 8).
-- Relecture croisée des deux parties.
+- Relecture croisée des deux parties par les deux membres du binôme.
 
 **Méthode de travail avec Git :**
 - `git pull` avant chaque séance ;
